@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:snap_x/splash_screen.dart';
-import 'package:snap_x/todo.dart';
+ import 'package:snap_x/todo.dart';
 
 void main() {
   runApp(const MyApp());

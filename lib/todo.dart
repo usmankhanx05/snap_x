@@ -71,23 +71,35 @@ class _TodoState extends State<Todo> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('snap_X')),
+      appBar: AppBar(title: Center(child: const Text('snap_X', style: TextStyle(
+        backgroundColor: Color(0XFF9575CD),
+        color: Colors.white,
+        fontWeight: FontWeight.bold,
+        fontSize: 25
+      ),))),
       body: Padding(
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.all(15),
+
         child: Column(
           children: [
             TextField(
-              controller: taskCont,
-              decoration: const InputDecoration(
-                hintText: 'Enter task',
-                border: OutlineInputBorder(),
-              ),
-            ),
+             controller: taskCont,
+             decoration: const InputDecoration(
+               hintText: 'Enter task',
+               border: OutlineInputBorder(),
+
+             ),
+                          ),
             const SizedBox(height: 10),
 
             ElevatedButton(
+
               onPressed: addOrUpdateTask,
-              child: Text(editingIndex == null ? 'Add Task' : 'Update Task'),
+              child: Text(editingIndex == null ? 'Add Task' : 'Update Task', style: TextStyle(
+         color: Color(0XFF9575CD), fontSize: 20,
+                fontWeight: FontWeight.bold
+               ),
+              ),
             ),
 
             const SizedBox(height: 10),
